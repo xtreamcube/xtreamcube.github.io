@@ -3,7 +3,7 @@ layout: post
 topic: "Questions"
 minutes: 4
 image: /assets/img/cover-faq.jpg
-cover_alt: "XtreamCube FAQ: the same username, one screen per account, no official app, renew on xtreamgate.com"
+cover_alt: "XtreamCube FAQ: the same username, one screen per account, the player you like, renew on xtreamgate.com"
 next_up: [xtreamcube-is-now-xtreamgate, xtream-codes-or-m3u, stream-errors-401-403-404]
 last_modified_at: 2026-12-17
 title: "XtreamCube FAQ: login, renewal, devices and the new name"
@@ -53,9 +53,9 @@ One at a time per account. You may install players on several devices, but if tw
 
 {% include fig.html src="fig-screens.webp" w="1200" h="560" alt="One account on several devices: fine when one of them plays, interrupted when two play at once, fine again with a second login" cap="Installing is unlimited. Playing is one screen per login." %}
 
-### Is there an official XtreamCube app?
+### Do I need a special XtreamCube app?
 
-No. You use a player you choose, such as TiviMate, IBO Player or UHF. Treat a file that claims to be "the XtreamCube app" as a fake.
+No. Your login works in the player you choose, such as TiviMate, IBO Player or UHF. If a website offers you a file to install, ask our support first whether the link is ours.
 
 ### Which device is the easiest to set up?
 
