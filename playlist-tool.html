@@ -1,0 +1,87 @@
+---
+layout: default
+title: "M3U playlist tool: clean, filter and convert in your browser"
+description: "Open an M3U playlist, see its categories, remove duplicates, keep only what you watch and save a clean copy. Convert Xtream Codes logins to M3U links and back. Nothing leaves your device."
+image: /assets/img/cover-tool.jpg
+permalink: /playlist-tool/
+local_only: true
+tool_name: "M3U playlist tool"
+---
+<div class="wrap post" style="display:grid;gap:24px">
+  <header class="posthead">
+    <h1>M3U playlist tool</h1>
+    <p class="lead">Open a playlist, keep only what you watch and save a clean copy. Everything happens on your device: this page is locked so that your browser refuses to send data from it.</p>
+  </header>
+  <div class="tabs" role="tablist" aria-label="Tools">
+    <button role="tab" id="t1" aria-controls="p1" aria-selected="true">Clean a playlist</button>
+    <button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">Login to M3U link</button>
+    <button role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1">M3U link to login</button>
+  </div>
+
+  <div class="toolbox" role="tabpanel" id="p1" aria-labelledby="t1">
+    <div>
+      <label class="l" for="src">Playlist text</label>
+      <textarea id="src" spellcheck="false" autocomplete="off" placeholder="Paste the content of an .m3u file here, or open a file"></textarea>
+    </div>
+    <div class="acts">
+      <input type="file" id="file" accept=".m3u,.m3u8,.txt" hidden>
+      <button class="btn" id="open">Open a file</button>
+      <button class="btn ghost" id="demo">Try the demo list</button>
+      <button class="btn ghost" id="reset">Clear</button>
+    </div>
+    <p class="msg" id="msg" role="status">Paste a playlist, open a file or try the demo list.</p>
+    <div id="out" hidden style="display:grid;gap:20px">
+      <div class="stats" id="stats"></div>
+      <div class="opts">
+        <label class="chk"><input type="checkbox" id="dd" checked>Remove duplicate addresses</label>
+        <label class="chk"><input type="checkbox" id="bad" checked>Remove entries without a valid address</label>
+        <label class="chk">Sort <select id="sort" style="width:auto"><option value="">Keep the order</option><option value="title">By name</option><option value="group">By category</option></select></label>
+      </div>
+      <div>
+        <p style="display:flex;flex-wrap:wrap;gap:0 14px;align-items:center"><b>Categories to keep</b> <button class="link" id="all">Select all</button> <button class="link" id="none">Select none</button></p>
+        <div class="groups" id="groups"></div>
+      </div>
+      <div class="acts" style="align-items:center"><button class="btn" id="save">Save clean playlist</button><span id="left" class="msg" role="status"></span></div>
+    </div>
+  </div>
+
+  <div class="toolbox" role="tabpanel" id="p2" aria-labelledby="t2" hidden>
+    <div class="three">
+      <div><label class="l" for="sv">Server</label><input type="text" id="sv" autocomplete="off" spellcheck="false" placeholder="http://example.com:8080"></div>
+      <div><label class="l" for="us">Username</label><input type="text" id="us" autocomplete="off" spellcheck="false"></div>
+      <div><label class="l" for="pw">Password</label><input type="text" id="pw" autocomplete="off" spellcheck="false"></div>
+    </div>
+    <div><label class="l" for="m3u">M3U link</label><textarea class="s" id="m3u" readonly></textarea><button class="link" data-copy="m3u">Copy the M3U link</button></div>
+    <div><label class="l" for="epg">TV guide (EPG) link</label><textarea class="s" id="epg" readonly></textarea><button class="link" data-copy="epg">Copy the guide link</button></div>
+  </div>
+
+  <div class="toolbox" role="tabpanel" id="p3" aria-labelledby="t3" hidden>
+    <div><label class="l" for="lk">M3U link</label><textarea class="s" id="lk" spellcheck="false" autocomplete="off" placeholder="http://example.com:8080/get.php?username=…&amp;password=…"></textarea></div>
+    <p class="msg" id="lmsg" role="status">Paste a link that contains a username and a password.</p>
+    <div class="three">
+      <div><label class="l" for="o1">Server</label><input type="text" id="o1" readonly></div>
+      <div><label class="l" for="o2">Username</label><input type="text" id="o2" readonly></div>
+      <div><label class="l" for="o3">Password</label><input type="text" id="o3" readonly></div>
+    </div>
+  </div>
+
+  <div class="body" style="max-width:760px">
+    <h2>How to use it</h2>
+    <ol>
+      <li><strong>Get the file.</strong> If you only have an M3U link, open it once in your computer's browser: it downloads a text file. This page cannot fetch links, on purpose.</li>
+      <li><strong>Untick the categories</strong> you never watch.</li>
+      <li><strong>Save</strong>, then load the new file into a player that accepts local playlists.</li>
+    </ol>
+    <h2>How we keep it private</h2>
+    <p>The page carries a security rule, <code>connect-src 'none'</code>, that tells your browser to refuse every background request from this page. There is no form to submit and no account. The code is the same open-source <a href="https://github.com/xtreamcube/m3u-toolkit">m3u-toolkit</a> you can read and run yourself.</p>
+    <h2>Learn more</h2>
+    <ul>
+      <li><a href="/how-an-m3u-playlist-works/">How an M3U playlist works, line by line</a></li>
+      <li><a href="/clean-split-merge-playlists/">Clean, split and merge playlists without breaking them</a></li>
+      <li><a href="/xtream-codes-or-m3u/">Xtream Codes login or M3U link?</a></li>
+      <li><a href="/tv-guide-checker/">TV guide empty? Check it against your playlist</a></li>
+    </ul>
+  </div>
+</div>
+<script src="/assets/m3u-toolkit.js?v=2"></script>
+<script src="/assets/tool.js?v=1"></script>

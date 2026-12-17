@@ -1,0 +1,111 @@
+---
+layout: default
+title: "XtreamCube is now XtreamGate: official guides and free playlist tools"
+description: "Official XtreamCube notes. XtreamCube is now XtreamGate: official addresses, illustrated guides on M3U playlists, logins and TV guides, videos and a free in-browser playlist tool."
+image: /assets/img/cover-rename.jpg
+---
+<section class="hero">
+  <div class="wrap">
+    <div class="open">
+      <div>
+        <h1>XtreamCube is now <span class="grad">XtreamGate</span></h1>
+        <p class="lead">Same team, same service, new name. This is our official notes site: pick something from the guide below, or go straight to the main website.</p>
+        <p class="acts"><a class="btn" href="https://xtreamgate.com">Go to xtreamgate.com</a> <a class="btn ghost" href="/xtreamcube-is-now-xtreamgate/">What changed</a></p>
+      </div>
+      <div class="addr">
+        <h2>Is this address ours?</h2>
+        <p>Check a website before you log in or pay.</p>
+        <label for="addr" class="sr">Website address</label>
+        <div class="addr-row"><input type="text" id="addr" inputmode="url" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="Paste an address"><button class="btn" id="addr-go">Check</button></div>
+        <p id="addr-out" class="addr-out" role="status"></p>
+        <ul><li><a href="https://xtreamgate.com">xtreamgate.com</a> main website</li><li><a href="https://xtreamcube.shop">xtreamcube.shop</a> guides and tools</li></ul>
+      </div>
+    </div>
+
+    <div class="epg" role="group" aria-label="Guide to this site">
+      <div class="ch"><span class="name">New name</span><div class="slots">
+        <a class="slot s-read" style="--w:2" href="/xtreamcube-is-now-xtreamgate/"><b>What changed and where to go</b><i>Read, 2 min</i></a>
+        <a class="slot s-watch" style="--w:2" href="#videos"><b>The official website</b><i>Watch</i></a></div></div>
+      <div class="ch"><span class="name">Login</span><div class="slots">
+        <a class="slot s-read" style="--w:3" href="/xtream-codes-or-m3u/"><b>Xtream Codes or M3U link?</b><i>Read, 3 min</i></a>
+        <a class="slot s-watch" style="--w:2" href="#videos"><b>Renew and log in</b><i>Watch</i></a></div></div>
+      <div class="ch"><span class="name">Playlist</span><div class="slots">
+        <a class="slot s-read" style="--w:3" href="/how-an-m3u-playlist-works/"><b>An M3U file, line by line</b><i>Read, 3 min</i></a>
+        <a class="slot s-read" style="--w:2" href="/m3u-or-m3u8/"><b>M3U or M3U8?</b><i>Read, 3 min</i></a>
+        <a class="slot s-read" style="--w:3" href="/clean-split-merge-playlists/"><b>Clean, split and merge</b><i>Read, 3 min</i></a>
+        <a class="slot s-tool" style="--w:2" href="/playlist-tool/"><b>Playlist tool</b><i>Use it here</i></a></div></div>
+      <div class="ch"><span class="name">TV guide</span><div class="slots">
+        <a class="slot s-read" style="--w:3" href="/epg-not-showing-checklist/"><b>Why your TV guide is empty</b><i>Read, 3 min</i></a>
+        <a class="slot s-tool" style="--w:2" href="/tv-guide-checker/"><b>TV guide checker</b><i>Use it here</i></a></div></div>
+      <div class="ch"><span class="name">Errors</span><div class="slots">
+        <a class="slot s-read" style="--w:4" href="/stream-errors-401-403-404/"><b>What 401, 403 and 404 mean</b><i>Read, 4 min</i></a>
+        <a class="slot s-watch" style="--w:2" href="#videos"><b>Clear an app cache</b><i>Watch</i></a></div></div>
+      <div class="ch"><span class="name">Home network</span><div class="slots">
+        <a class="slot s-read" style="--w:3" href="/home-network-check-before-support/"><b>The 10-minute home check</b><i>Read, 3 min</i></a>
+        <a class="slot s-tool" style="--w:2" href="https://xtreamcube.shop/iptv-bandwidth-calculator/"><b>Bandwidth calculator</b><i>Online tool</i></a></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap sec" aria-labelledby="where">
+  <h2 id="where">Where to go for what</h2>
+  <div class="dest">
+    <a href="https://xtreamgate.com/freetrialiptv/"><h3>Free trial</h3><p>24 hours, no card</p><span>xtreamgate.com</span></a>
+    <a href="https://xtreamgate.com/renew/"><h3>Renew</h3><p>With the same username</p><span>xtreamgate.com</span></a>
+    <a href="https://xtreamgate.github.io"><h3>Set up a device</h3><p>A few steps for Fire TV, Apple, MAG, Smart TV and more</p><span>xtreamgate.github.io</span></a>
+    <a href="https://github.com/xtreamcube/m3u-toolkit"><h3>Open source</h3><p>The playlist toolkit behind this site</p><span>github.com/xtreamcube</span></a>
+  </div>
+</section>
+
+<section class="wrap sec" aria-labelledby="guides">
+  <h2 id="guides">Illustrated guides</h2>
+  <div class="cards">
+  {% for p in site.posts %}
+    <a class="card" href="{{ p.url }}"><img src="{{ p.image }}" alt="{{ p.cover_alt }}" width="1200" height="630" loading="lazy"><h3>{{ p.title }}</h3><p>{{ p.minutes }} min read</p></a>
+  {% endfor %}
+  </div>
+</section>
+
+<section class="band" id="tools" aria-labelledby="tools-h">
+  <div class="wrap sec" style="padding:0">
+    <h2 id="tools-h">Two tools that keep your data on your device</h2>
+    <p class="sub">They work inside this page. Both are set so that your browser refuses to send anything, and <a href="https://github.com/xtreamcube/m3u-toolkit">the code is open</a>.</p>
+    <div class="pair">
+      <a class="card" href="/playlist-tool/"><img src="/assets/img/cover-tool.jpg" alt="The playlist tool showing entries, groups and duplicates with a download button" width="1200" height="630" loading="lazy"><h3>Playlist tool</h3><p>See what is inside an M3U file, untick what you never watch, save a clean copy. Turns a login into a link, and back.</p></a>
+      <a class="card" href="/tv-guide-checker/"><img src="/assets/img/cover-guide-tool.jpg" alt="The TV guide checker showing which channels work and which ID would fix the others" width="1200" height="630" loading="lazy"><h3>TV guide checker</h3><p>Find out why channels show "No information", and get the ID that fixes them when there is a clear match.</p></a>
+    </div>
+  </div>
+</section>
+
+<section class="wrap sec" aria-labelledby="videos">
+  <h2 id="videos">Short videos</h2>
+  <p class="sub">All from our channel, <a href="https://www.youtube.com/@XtreamCube">@XtreamCube</a>. YouTube loads only when you press play.</p>
+  <div class="cards vids">
+    <a class="vid" data-yt="f_iLMDtIEKc" href="https://www.youtube.com/watch?v=f_iLMDtIEKc"><span class="shot"><img src="/assets/img/video-official.webp" alt="" width="1280" height="720" loading="lazy"></span><h3>XtreamCube is now XtreamGate: official website</h3></a>
+    <a class="vid" data-yt="NKCWUl_3nB4" href="https://www.youtube.com/watch?v=NKCWUl_3nB4"><span class="shot"><img src="/assets/img/video-trial.webp" alt="" width="1280" height="720" loading="lazy"></span><h3>How to get a 24-hour trial, no card</h3></a>
+    <a class="vid" data-yt="mwq_JDl17n8" href="https://www.youtube.com/watch?v=mwq_JDl17n8"><span class="shot"><img src="/assets/img/video-firestick.webp" alt="" width="1280" height="720" loading="lazy"></span><h3>Fire TV Stick setup in 5 minutes</h3></a>
+    <a class="vid" data-yt="EQpqCmLh7_c" href="https://www.youtube.com/watch?v=EQpqCmLh7_c"><span class="shot"><img src="/assets/img/video-renew.webp" alt="" width="1280" height="720" loading="lazy"></span><h3>Renew and log in: how your account works</h3></a>
+    <a class="vid" data-yt="xMrxKgnwINY" href="https://www.youtube.com/watch?v=xMrxKgnwINY"><span class="shot"><img src="/assets/img/video-downloader.webp" alt="" width="1280" height="720" loading="lazy"></span><h3>Install Downloader on Fire TV</h3></a>
+    <a class="vid" data-yt="Xj-DIXAJ_bE" href="https://www.youtube.com/watch?v=Xj-DIXAJ_bE"><span class="shot"><img src="/assets/img/video-cache.webp" alt="" width="1280" height="720" loading="lazy"></span><h3>Clear an app cache on Fire TV</h3></a>
+  </div>
+</section>
+
+<section class="wrap sec" aria-labelledby="online">
+  <h2 id="online">More tools on xtreamcube.shop</h2>
+  <div class="shots">
+    <a href="https://xtreamcube.shop/xtream-m3u-converter/"><img src="/assets/img/shot-xtream-m3u-converter.webp" alt="Screenshot of the Xtream Codes to M3U converter page" width="1010" height="540" loading="lazy"><h3>Xtream Codes to M3U converter</h3><p>Works in both directions, in your browser.</p></a>
+    <a href="https://xtreamcube.shop/iptv-bandwidth-calculator/"><img src="/assets/img/shot-iptv-bandwidth-calculator.webp" alt="Screenshot of the bandwidth calculator with streams, quality and hours per day" width="990" height="750" loading="lazy"><h3>Bandwidth calculator</h3><p>Speed and data you need, worked out in your browser.</p></a>
+    <a href="https://xtreamcube.shop/m3u-playlist-analyzer/"><img src="/assets/img/shot-m3u-playlist-analyzer.webp" alt="Screenshot of the M3U playlist analyzer with its paste box" width="990" height="550" loading="lazy"><h3>M3U playlist analyzer</h3><p>Runs on our server, nothing is stored.</p></a>
+    <a href="https://xtreamcube.shop/epg-matcher/"><img src="/assets/img/shot-epg-matcher.webp" alt="Screenshot of the EPG matcher with playlist and guide boxes" width="990" height="710" loading="lazy"><h3>EPG matcher</h3><p>Fills in missing guide IDs. Runs on our server, nothing is stored.</p></a>
+  </div>
+</section>
+
+<section class="wrap sec faq" aria-labelledby="faq">
+  <h2 id="faq">Questions people ask</h2>
+  <details open><summary>Is XtreamGate the same as XtreamCube?</summary><p>Yes. XtreamGate is the new name of XtreamCube: the same team and the same service.</p></details>
+  <details><summary>What is the official XtreamCube website?</summary><p>The main website is <a href="https://xtreamgate.com">xtreamgate.com</a>. Setup guides and tools are on <a href="https://xtreamcube.shop">xtreamcube.shop</a>, these notes are on xtreamcube.github.io and the setup cards are on <a href="https://xtreamgate.github.io">xtreamgate.github.io</a>. The address you end up on should be one of these four.</p></details>
+  <details><summary>How do I renew?</summary><p>Go to <a href="https://xtreamgate.com/renew/">xtreamgate.com/renew</a> and give the same username you already use.</p></details>
+  <details><summary>Can I watch on two screens with one account?</summary><p>One account is for one screen at a time. For a second screen, ask support on the live chat about an extra login at a reduced price.</p></details>
+  <details><summary>Do the tools on this site send my login anywhere?</summary><p>No. They run entirely on your device, and their pages tell the browser to refuse any outgoing data request. You can read the <a href="https://github.com/xtreamcube/m3u-toolkit">source code</a>.</p></details>
+</section>
+<script src="/assets/address.js?v=2" defer></script>

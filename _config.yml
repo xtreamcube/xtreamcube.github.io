@@ -1,0 +1,24 @@
+title: XtreamCube (now XtreamGate)
+tagline: Official notes, guides and free playlist tools
+description: >-
+  Official XtreamCube notes: XtreamCube is now XtreamGate. Illustrated guides on
+  M3U playlists, Xtream Codes logins, TV guides (EPG) and home network checks,
+  plus a free playlist tool that runs in your browser.
+url: "https://xtreamcube.github.io"
+baseurl: ""
+author: XtreamCube
+lang: en
+logo: /assets/logo.png
+twitter:
+  username: Xtreamcube_com
+  card: summary_large_image
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+permalink: /:title/
+exclude:
+  - README.md
+defaults:
+  - scope: { path: "google95cb64bd99b5cb94.html" }
+    values: { sitemap: false }

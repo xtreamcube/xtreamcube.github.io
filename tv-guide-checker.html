@@ -1,0 +1,52 @@
+---
+layout: default
+title: "TV guide checker: find out why channels show No information"
+description: "Open your M3U playlist and your XMLTV guide to see which channels have no programmes, why, and which ID would fix them. Runs on your device, nothing is uploaded."
+image: /assets/img/cover-guide-tool.jpg
+permalink: /tv-guide-checker/
+local_only: true
+tool_name: "TV guide checker"
+---
+<div class="wrap post" style="display:grid;gap:24px">
+  <header class="posthead">
+    <h1>TV guide checker</h1>
+    <p class="lead">Some channels show "No information"? Open your playlist and your guide file. You get the reason for each channel, and the ID that would fix it when there is a clear match.</p>
+  </header>
+  <div class="toolbox">
+    <div class="two">
+      <div class="drop" id="d1"><h2>1. Your playlist</h2><p id="n1">An .m3u or .m3u8 file</p><input type="file" id="f1" accept=".m3u,.m3u8,.txt" hidden><button class="btn" id="b1">Open the playlist</button></div>
+      <div class="drop" id="d2"><h2>2. Your guide</h2><p id="n2">An XMLTV file: .xml or .xml.gz</p><input type="file" id="f2" accept=".xml,.gz,.xmltv" hidden><button class="btn" id="b2">Open the guide</button></div>
+    </div>
+    <p><button class="link" id="demo">Try it with demo files</button></p>
+    <p class="msg" id="msg" role="status"></p>
+    <div id="out" hidden style="display:grid;gap:20px">
+      <p class="verdict" id="verdict"></p>
+      <div class="meter" id="meter" aria-hidden="true"></div>
+      <div class="filters" id="filters" role="group" aria-label="Show channels by result"></div>
+      <div class="tbl" tabindex="0"><table><thead><tr><th>Channel</th><th>ID in the playlist</th><th>Result</th></tr></thead><tbody id="rows"></tbody></table></div>
+      <p class="msg" id="more"></p>
+      <div class="acts" style="align-items:center"><button class="btn" id="save">Save the fixed playlist</button><span class="msg" id="fix"></span></div>
+    </div>
+  </div>
+  <div class="body" style="max-width:760px">
+    <h2>Where to get the two files</h2>
+    <ol>
+      <li><strong>The playlist.</strong> Open your M3U link once in your computer's browser: it downloads the file.</li>
+      <li><strong>The guide.</strong> Do the same with the guide link (EPG or XMLTV link). With Xtream Codes details, the <a href="/playlist-tool/">playlist tool</a> builds both links for you.</li>
+    </ol>
+    <h2>What each result means</h2>
+    <ul>
+      <li><strong>Guide works.</strong> The guide has programmes for this channel, now or later. If your player still shows nothing, refresh its guide.</li>
+      <li><strong>Programmes are over.</strong> The guide file is old for this channel. Download a fresh one.</li>
+      <li><strong>No programmes.</strong> The guide knows the channel but has nothing for it. Only the guide's source can fix that.</li>
+      <li><strong>ID not in the guide.</strong> The playlist and the guide use different IDs. This is the case a suggestion usually solves.</li>
+      <li><strong>No ID.</strong> The playlist does not say which guide channel to use.</li>
+    </ul>
+    <p>Suggestions come from channel names, so check them when the same channel exists in several countries. Films and series episodes are left out: they have no TV guide.</p>
+    <h2>Private by design</h2>
+    <p>Playlists and guide links contain your login. That is why this page tells your browser to refuse every background request (<code>connect-src 'none'</code>). The code is our open-source <a href="https://github.com/xtreamcube/m3u-toolkit">m3u-toolkit</a>.</p>
+    <p>New to this? Start with <a href="/epg-not-showing-checklist/">Why your TV guide is empty</a>.</p>
+  </div>
+</div>
+<script src="/assets/m3u-toolkit.js?v=2"></script>
+<script src="/assets/guide.js?v=1"></script>
