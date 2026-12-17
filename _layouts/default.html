@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#070A13">
+{% if page.local_only %}<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'none'; form-action 'none'">{% endif %}
+<title>{{ page.title }}{% if page.topic %} | XtreamCube{% endif %}</title>
+{% seo title=false %}
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/atom+xml" title="XtreamCube notes" href="/feed.xml">
+<link rel="stylesheet" href="/assets/site.css?v=4">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","@id":"https://xtreamgate.com/#organization","name":"XtreamGate","alternateName":"XtreamCube","url":"https://xtreamgate.com/","logo":"https://xtreamcube.github.io/assets/logo.png","sameAs":["https://xtreamcube.shop/","https://github.com/xtreamcube","https://github.com/XtreamGate","https://www.youtube.com/@XtreamCube","https://x.com/Xtreamcube_com","https://www.instagram.com/xtreamcube/","https://medium.com/@XtreamCube"]}
+</script>
+{% if page.tool_name %}<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"{{ page.tool_name }}","url":"{{ site.url }}{{ page.permalink }}","description":"{{ page.description }}","applicationCategory":"UtilitiesApplication","operatingSystem":"Any, in a web browser","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@id":"https://xtreamgate.com/#organization"}}
+</script>{% endif %}
+{% if page.topic %}<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"{{ site.url }}/"},{"@type":"ListItem","position":2,"name":"{{ page.title }}"}]}
+</script>{% endif %}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="/"><img src="/assets/apple-touch-icon.png" alt="" width="36" height="36"><span>XtreamCube <small>now XtreamGate</small></span></a>
+    <nav aria-label="Main">
+      <a href="/#guides">Guides</a>
+      <a href="/#tools">Tools</a>
+      <a href="/#videos">Videos</a>
+      <a href="/about/">About</a>
+    </nav>
+    <a class="btn small" href="https://xtreamgate.com">xtreamgate.com</a>
+  </div>
+</header>
+<main id="main">
+{{ content }}
+</main>
+<footer class="foot">
+  <div class="wrap cols">
+    <div>
+      <a class="brand" href="/"><img src="/assets/apple-touch-icon.png" alt="" width="36" height="36"><span>XtreamCube <small>now XtreamGate</small></span></a>
+      <p>Short, illustrated notes from the XtreamGate team. Support is on the live chat at <a href="https://xtreamgate.com">xtreamgate.com</a>.</p>
+    </div>
+    <div>
+      <h2>Official addresses</h2>
+      <a href="https://xtreamgate.com">xtreamgate.com</a>
+      <a href="https://xtreamcube.shop">xtreamcube.shop</a>
+      <a href="https://xtreamgate.github.io">xtreamgate.github.io</a>
+      <a href="https://github.com/xtreamcube">github.com/xtreamcube</a>
+    </div>
+    <div>
+      <h2>Here</h2>
+      <a href="/#guides">Guides</a>
+      <a href="/playlist-tool/">Playlist tool</a>
+      <a href="/tv-guide-checker/">TV guide checker</a>
+      <a href="/about/">About</a>
+      <a href="/feed.xml">RSS feed</a>
+    </div>
+    <div>
+      <h2>Follow</h2>
+      <a href="https://www.youtube.com/@XtreamCube">YouTube</a>
+      <a href="https://x.com/Xtreamcube_com">X</a>
+      <a href="https://www.instagram.com/xtreamcube/">Instagram</a>
+      <a href="https://medium.com/@XtreamCube">Medium</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/site.js?v=4" defer></script>
+</body>
+</html>
