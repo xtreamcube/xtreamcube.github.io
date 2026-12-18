@@ -8,6 +8,11 @@ next_up: [xtreamcube-is-now-xtreamgate, xtream-codes-or-m3u, stream-errors-401-4
 last_modified_at: 2026-12-17
 title: "XtreamCube FAQ: login, renewal, devices and the new name"
 description: "Short answers to what XtreamCube customers ask most: the new name XtreamGate, where to log in and renew, how many screens, which app, and how to reach support."
+video:
+  id: NKCWUl_3nB4
+  title: "XtreamCube Free Trial: How to Get a 24-Hour IPTV Trial (No Card)"
+  desc: "How to start the free 24-hour trial: no card, nothing auto-renews."
+  date: "2026-12-17T12:00:00+00:00"
 permalink: /xtreamcube-faq/
 ---
 

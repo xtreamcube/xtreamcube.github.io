@@ -8,6 +8,11 @@ next_up: [xtream-codes-or-m3u, home-network-check-before-support, how-an-m3u-pla
 last_modified_at: 2026-12-17
 title: "XtreamCube is now XtreamGate: what changed and where to go"
 description: "XtreamCube now operates as XtreamGate. Here is what the new name means for you, which websites are official, and where to find setup help."
+video:
+  id: f_iLMDtIEKc
+  title: "XtreamCube is now XtreamGate: Official Website"
+  desc: "The new name, the official addresses and where to start."
+  date: "2026-12-17T12:00:00+00:00"
 permalink: /xtreamcube-is-now-xtreamgate/
 ---
 
