@@ -8,6 +8,11 @@ next_up: [stream-errors-401-403-404, epg-not-showing-checklist, xtream-codes-or-
 last_modified_at: 2026-12-17
 title: "The 10-minute home network check to do before contacting support"
 description: "Buffering, freezing or channels that won't start? Run this short home network check first: it finds most problems and makes support much faster when you do need it."
+video:
+  id: Z-rDZWkO7ZI
+  title: "XtreamCube Buffering or Freezing? Fix It in 4 Steps (Now XtreamGate)"
+  desc: "Four checks for a stream that buffers or freezes, in the right order."
+  date: "2026-12-19T20:00:00+00:00"
 permalink: /home-network-check-before-support/
 ---
 
