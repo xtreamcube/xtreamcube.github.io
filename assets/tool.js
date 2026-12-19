@@ -25,7 +25,20 @@
     var n = result().entries.length;
     $('left').textContent = n + ' of ' + list.entries.length + ' entries will be saved.'; $('save').disabled = !n;
   }
+  /* files that only look like a playlist */
+  function notAList(text) {
+    var t = text.replace(/^\uFEFF/, '').trim(), head = t.slice(0, 4000);
+    if (/^\x1f|^PK\x03\x04/.test(t)) return 'This file is compressed. Extract it first, then open the file inside.';
+    if (/^<(\?xml|tv[\s>])/i.test(t) && /<(tv|channel|programme)[\s>]/i.test(head)) return 'This is a TV guide file, not a playlist. Use the TV guide checker for it.';
+    if (/^<(!doctype|html|head|body|\?xml)/i.test(t)) return 'This is a web page, not a playlist. Copy the link again, in full, and download the list once more.';
+    if (/^[{\[]/.test(t)) return 'This is a reply from a server, not a playlist. Check the username, the password and the end date.';
+    if (/#EXT-X-(TARGETDURATION|STREAM-INF)/.test(head) && !/group-title=|tvg-/.test(head)) return 'This is the index of one stream, not a channel list.';
+    if (/^#EXTM3U[^\n]*$/.test(t)) return 'The first line is right, but the list is empty. Download it again, then ask support.';
+    return '';
+  }
   function load(text) {
+    var no = notAList(text);
+    if (no) { off.clear(); list = null; $('out').hidden = true; $('out').style.display = 'none'; say(no, true); return; }
     off.clear(); list = T.parse(text);
     if (!text.trim()) { $('out').hidden = true; $('out').style.display = 'none'; say('Paste a playlist, open a file or try the demo list.'); return; }
     if (!list.entries.length) { $('out').hidden = true; $('out').style.display = 'none'; say('No entries found. A playlist has #EXTINF lines, each followed by an address.', true); return; }
@@ -51,7 +64,7 @@
   $('open').onclick = function () { $('file').click(); };
   $('file').onchange = function () {
     var f = this.files[0]; if (!f) return; var r = new FileReader();
-    r.onload = function () { var t = String(r.result); $('src').value = t.length > 2e6 ? t.slice(0, 2e6) + '\n# … shortened on screen, the whole file is loaded' : t; load(t); };
+    r.onload = function () { var t = String(r.result); $('src').value = t.length > 2e6 ? t.slice(0, 2e6) + '\n# … shortened on screen, the whole file is loaded' : t; load(t); if (!t.trim()) say('This file is empty. Download it again, then ask support.', true); };
     r.onerror = function () { say('This file could not be read.', true); }; r.readAsText(f); this.value = '';
   };
   $('demo').onclick = function () { $('src').value = DEMO; load(DEMO); };
