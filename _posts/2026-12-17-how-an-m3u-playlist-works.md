@@ -4,7 +4,7 @@ topic: "Playlist"
 minutes: 3
 image: /assets/img/cover-m3u.jpg
 cover_alt: "A colour-coded M3U entry with its tvg-id, group-title, name and address"
-next_up: [m3u-or-m3u8, clean-split-merge-playlists, epg-not-showing-checklist]
+next_up: [open-check-m3u-playlist, m3u-or-m3u8, clean-split-merge-playlists]
 last_modified_at: 2026-12-17
 title: "How an M3U playlist works, line by line"
 description: "A plain-English walkthrough of the M3U playlist format: the header, #EXTINF lines, tvg-id, tvg-logo, group-title and the stream URL, with the mistakes that break a list."
