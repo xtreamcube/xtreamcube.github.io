@@ -8,6 +8,11 @@ next_up: [m3u-or-m3u8, stream-errors-401-403-404, clean-split-merge-playlists]
 last_modified_at: 2026-12-17
 title: "Xtream Codes login or M3U link: which one should you use?"
 description: "Most services give you both an Xtream Codes login and an M3U link. Here is what each one does, which players accept which, and how to convert one into the other."
+video:
+  id: lMJ2LMuW20o
+  title: "XtreamCube Login: M3U Link or Xtream Codes? Which One to Use (Now XtreamGate)"
+  desc: "The two ways to connect a player, and which one to choose."
+  date: "2026-12-20T08:00:00+00:00"
 permalink: /xtream-codes-or-m3u/
 ---
 
